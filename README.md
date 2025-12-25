@@ -1,18 +1,47 @@
-# React + Vite
+# 🛒 ShopSphere – E-commerce Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ShopSphere is a modern, responsive e-commerce frontend built with **React** and **Vite**.  
+It features a clean login experience, animated UI, product listing, search & filter, and a premium hero carousel.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+👉 https://shopsphere-self.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Features
 
-Note: This will impact Vite dev & build performances.
+- 🔐 Login page with Remember Me functionality
+- 🎠 Auto-changing hero image carousel
+- 🔍 Product search with clear (✕) option
+- 🧭 Category-based product filtering
+- 📄 Pagination for large product lists
+- 👤 Profile dropdown with Logout
+- ⚡ Smooth animations using Framer Motion
+- 📱 Fully responsive (desktop & mobile)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Routing:** React Router DOM
+- **State Management:** React Hooks
+- **Deployment:** Vercel
+
+---
+
+## 📂 Project Setup
+
+### Clone the repository
+```bash
+git clone https://github.com/sonalsingh23/shopsphere.git
+
+
+
+Login crediential 
+username : user
+password : password
